@@ -1,0 +1,6 @@
+bloodlink.db
+.venv/
+venv/
+.env
+_pycache_/
+*.pyc
